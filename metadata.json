@@ -1,0 +1,6 @@
+{
+  "name": "SENSIFY AI",
+  "description": "Gaming sensitivity generator for Free Fire and Free Fire MAX with real hardware detection, custom profiles, and one-tap copy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

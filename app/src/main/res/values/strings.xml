@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">SENSIFY AI</string>
+    <string name="tagline">PRECISION TUNING ENGINE</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Dashboard</string>
+    <string name="nav_generator">Generator</string>
+    <string name="nav_profiles">Profiles</string>
+    <string name="nav_device">Device</string>
+
+    <!-- Games -->
+    <string name="game_free_fire">Free Fire</string>
+    <string name="game_free_fire_max">Free Fire MAX</string>
+
+    <!-- Sensitivity labels -->
+    <string name="sens_general">General</string>
+    <string name="sens_red_dot">Red Dot</string>
+    <string name="sens_scope_2x">2X Scope</string>
+    <string name="sens_scope_4x">4X Scope</string>
+    <string name="sens_sniper">Sniper Scope</string>
+    <string name="sens_free_look">Free Look</string>
+
+    <!-- Actions -->
+    <string name="action_copy_all">Copy All</string>
+    <string name="action_copied">Copied!</string>
+    <string name="action_save_profile">Save Profile</string>
+    <string name="action_update_profile">Update Profile</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_generate">Recalculate</string>
+    <string name="action_open_generator">Open Generator</string>
+    <string name="action_rescan_device">Re-scan Device</string>
+    <string name="action_use_detected">Use Detected</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_load">Load</string>
+    <string name="action_edit">Edit</string>
+
+    <!-- Calibration & Disclaimers -->
+    <string name="calibration_disclaimer">Calculated starting values based on your display geometry, refresh rate, and memory tier. Fine-tune in Training Ground—no setting guarantees headshots.</string>
+    <string name="permissions_note_title">Permissions &amp; Android Access</string>
+    <string name="permissions_note_body">SENSIFY AI requires zero dangerous Android permissions. Device brand, model, RAM, screen resolution, and refresh rate are read via standard public Android APIs. Changing system-wide DPI or touch sensitivity requires manual Developer Options on Android, and hardware touch sampling rate is not exposed to regular apps.</string>
+</resources>
